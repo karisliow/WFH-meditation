@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#52796f">
+  <title>Pause & Breathe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="fantasy-scenery" aria-hidden="true">
+    <span class="cloud cloud-one"></span>
+    <span class="cloud cloud-two"></span>
+    <span class="distant-home">♜</span>
+    <span class="hill hill-back"></span>
+    <span class="hill hill-front"></span>
+  </div>
+  <main class="app-shell">
+    <header>
+      <p class="eyebrow">A quiet moment for you</p>
+      <h1>Pause &amp; Breathe</h1>
+      <p class="intro">Choose a short session, settle comfortably, and follow the breathing circle.</p>
+    </header>
+
+    <section class="session-card" aria-label="Meditation timer">
+      <div class="duration-picker" role="group" aria-label="Choose session duration">
+        <button class="duration active" data-minutes="1" aria-pressed="true">1 min</button>
+        <button class="duration" data-minutes="3" aria-pressed="false">3 min</button>
+        <button class="duration" data-minutes="5" aria-pressed="false">5 min</button>
+      </div>
+
+      <div class="breathing-space">
+        <div class="breathing-circle" id="breathingCircle" aria-hidden="true">
+          <span class="circle-glow"></span>
+        </div>
+        <p class="breathing-instruction" id="breathingInstruction" aria-live="polite">Ready when you are</p>
+        <p class="timer" id="timer" aria-label="Time remaining">01:00</p>
+      </div>
+
+      <div class="controls">
+        <button class="primary" id="startPauseButton">Start session</button>
+        <button class="secondary" id="resetButton">Reset</button>
+      </div>
+
+      <div class="sound-options" aria-label="Audio options">
+        <label class="sound-toggle">
+          <input type="checkbox" id="voiceToggle" checked>
+          <span>Spoken breathing guidance</span>
+        </label>
+        <label class="sound-toggle">
+          <input type="checkbox" id="noiseToggle">
+          <span>Soft white noise</span>
+        </label>
+        <label class="sound-toggle">
+          <input type="checkbox" id="soundToggle" checked>
+          <span>Gentle chime at the end</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="tip-card" aria-label="Meditation guidance">
+      <h2>Before you begin</h2>
+      <p>Sit in a comfortable position. Relax your shoulders and breathe naturally. If you feel uncomfortable, stop and return to your usual breathing.</p>
+    </section>
+
+    <p class="footer-note">No account needed. Your session stays on this device.</p>
+  </main>
+
+  <div class="completion-overlay" id="completionOverlay" hidden>
+    <div class="completion-card" role="dialog" aria-modal="true" aria-labelledby="completionTitle">
+      <div class="completion-icon" aria-hidden="true">✓</div>
+      <p class="eyebrow">Session complete</p>
+      <h2 id="completionTitle">A little calmer, one breath at a time.</h2>
+      <p>You took time to pause and care for yourself.</p>
+      <button class="primary" id="doneButton">Done</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
