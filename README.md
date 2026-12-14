@@ -1,6 +1,6 @@
 # Pause & Breathe
 
-A simple, senior-friendly meditation timer designed for GitHub Pages. It uses only HTML, CSS and JavaScript—no database, login, API key or build process is required.
+A simple, senior-friendly meditation timer designed for GitHub Pages.
 
 ## Features
 
